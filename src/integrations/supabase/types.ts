@@ -21,6 +21,7 @@ export type Database = {
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           function_name: string
@@ -42,17 +43,18 @@ export type Database = {
           created_at: string
           edited_analysis: Json | null
           id: string
-          original_analysis: Json
+          original_analysis: NonNullable<Json>
           status: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           approved_at?: string | null
           consultation_id?: string | null
           created_at?: string
           edited_analysis?: Json | null
           id?: string
-          original_analysis: Json
+          original_analysis: NonNullable<Json>
           status?: string
           user_id?: string
         }
@@ -62,7 +64,7 @@ export type Database = {
           created_at?: string
           edited_analysis?: Json | null
           id?: string
-          original_analysis?: Json
+          original_analysis?: NonNullable<Json>
           status?: string
           user_id?: string
         }
@@ -95,6 +97,7 @@ export type Database = {
           verified_by: string | null
           version: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           disease?: string
@@ -148,6 +151,7 @@ export type Database = {
           phone: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           address?: string
           base44_clinic_id?: string | null
@@ -185,50 +189,51 @@ export type Database = {
           clinical_document: Json | null
           created_at: string
           diagnosis: string
-          differentials: Json
+          differentials: NonNullable<Json>
           document_status: string
           duration_seconds: number | null
           ended_at: string | null
           family_advice: string
           id: string
-          instrumental_tests: Json
-          lab_tests: Json
+          instrumental_tests: NonNullable<Json>
+          lab_tests: NonNullable<Json>
           language: string
           patient_code: string
           patient_name: string
           patient_reference: string | null
-          prescriptions: Json
-          protocol_refs: Json
+          prescriptions: NonNullable<Json>
+          protocol_refs: NonNullable<Json>
           recommendation: string
           started_at: string | null
-          symptoms: Json
+          symptoms: NonNullable<Json>
           transcript: string
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           approved_at?: string | null
           chosen_diagnosis?: string
           clinical_document?: Json | null
           created_at?: string
           diagnosis?: string
-          differentials?: Json
+          differentials?: NonNullable<Json>
           document_status?: string
           duration_seconds?: number | null
           ended_at?: string | null
           family_advice?: string
           id?: string
-          instrumental_tests?: Json
-          lab_tests?: Json
+          instrumental_tests?: NonNullable<Json>
+          lab_tests?: NonNullable<Json>
           language?: string
           patient_code?: string
           patient_name?: string
           patient_reference?: string | null
-          prescriptions?: Json
-          protocol_refs?: Json
+          prescriptions?: NonNullable<Json>
+          protocol_refs?: NonNullable<Json>
           recommendation?: string
           started_at?: string | null
-          symptoms?: Json
+          symptoms?: NonNullable<Json>
           transcript?: string
           updated_at?: string
           user_id: string
@@ -239,23 +244,23 @@ export type Database = {
           clinical_document?: Json | null
           created_at?: string
           diagnosis?: string
-          differentials?: Json
+          differentials?: NonNullable<Json>
           document_status?: string
           duration_seconds?: number | null
           ended_at?: string | null
           family_advice?: string
           id?: string
-          instrumental_tests?: Json
-          lab_tests?: Json
+          instrumental_tests?: NonNullable<Json>
+          lab_tests?: NonNullable<Json>
           language?: string
           patient_code?: string
           patient_name?: string
           patient_reference?: string | null
-          prescriptions?: Json
-          protocol_refs?: Json
+          prescriptions?: NonNullable<Json>
+          protocol_refs?: NonNullable<Json>
           recommendation?: string
           started_at?: string | null
-          symptoms?: Json
+          symptoms?: NonNullable<Json>
           transcript?: string
           updated_at?: string
           user_id?: string
@@ -269,6 +274,7 @@ export type Database = {
           status: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           consultation_started_at?: string | null
           last_seen_at?: string
@@ -298,6 +304,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           allergies?: string[]
           blood_type?: string
@@ -339,6 +346,7 @@ export type Database = {
           status: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -370,6 +378,7 @@ export type Database = {
           telegram_support: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           card_holder?: string
           card_number?: string
@@ -399,6 +408,7 @@ export type Database = {
           symptoms_count: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           doctor_name?: string
@@ -442,6 +452,7 @@ export type Database = {
           user_id: string
           work_hours: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string
           base44_doctor_id?: string | null
@@ -500,6 +511,7 @@ export type Database = {
           protocol_id: string
           section: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           id?: string
@@ -537,6 +549,7 @@ export type Database = {
           starts_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           activated_by?: string | null
           branding_name?: string | null
@@ -578,6 +591,7 @@ export type Database = {
           symptoms: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           ai_summary?: string
           ai_urgency?: string
@@ -623,6 +637,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -670,7 +685,7 @@ export type Database = {
         Returns: boolean
       }
       is_pro: { Args: { _user_id: string }; Returns: boolean }
-      platform_stats: { Args: never; Returns: Json }
+      platform_stats: { Args: Record<PropertyKey, never>; Returns: Json }
       review_clinical_draft: {
         Args: {
           decision: string
