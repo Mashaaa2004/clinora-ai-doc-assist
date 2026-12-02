@@ -50,6 +50,13 @@
       "when": 1794374976651,
       "tag": "0006_revoke_legacy_and_trigger_function_access",
       "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1796195811049,
+      "tag": "0007_tighten_settings_clinics_protocol_files",
+      "breakpoints": true
     }
   ]
 }
